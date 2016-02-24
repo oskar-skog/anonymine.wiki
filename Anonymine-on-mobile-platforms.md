@@ -7,6 +7,7 @@ mobile platforms don't appear to have a Python interpreter nor curses library.
 However, they do have SSH terminals and Anonymine does work on platforms that do have SSH servers.
 
 
+
 SSH terminals
 =============
 
@@ -24,19 +25,29 @@ SSH terminals
 **Notice**: On unix, you don't see stars when you type your password.
 
 
+
 Setting up the server
 =====================
 
-On a unix machine, this is piece of cake.  Just crate a new user with Anonymine as the login shell and
+On a unix machine, this is piece of cake.  Just create a new user with Anonymine as the login shell and
 allow remote access to this account.
 
+To play Anonymine remotely, you need to know:
+- the [IP address](https://www.whatismyip.com/)
+- port (**22**)
+- username (you choose this yourself)
+- password (you choose this yourself)
 
-TODO: Mac OS X, Cygwin
+If you're on NATed network (if you don't know, you probably are), you need to use port forwarding.  
+Login on the router ([username admin, password admin](http://192.168.1.1/)), find the right page
+and add port 22->port 22 on your local IP (192.168.x.x).  You should find your local IP either on the
+router's configuration pages or in the computer's network settings.
+
 
 Linux Mint and Ubuntu
 ---------------------
 
-Obviously, you begin with installing the game.
+###Install the game.
 ```
 sudo apt-get install git
 git clone https://github.com/oskar-skog/anonymine.git
@@ -46,6 +57,7 @@ make
 sudo make install
 ```
 
+###Install SSHD
 The SSH server doesn't come pre-installed on Mint and Ubuntu.  
 **WARNING**: The SSH server will start immediately after installation
 and the default configuration allows access to everyone (except root).
@@ -53,6 +65,7 @@ and the default configuration allows access to everyone (except root).
 sudo apt-get install openssh-server
 ```
 
+###Fix the configuration
 I would recommend that you now edit `/etc/security/access.conf` and `/etc/pam.d/sshd`
 to prevent unwanted logins.
 
@@ -76,6 +89,7 @@ with
 account  required     pam_access.so
 ```
 
+###Add a specialized account
 To add an account for playing Anonymine remotely run
 ```
 sudo adduser --shell /usr/local/games/anonymine --ingroup games --no-create-home anonymine
@@ -83,6 +97,18 @@ sudo adduser --shell /usr/local/games/anonymine --ingroup games --no-create-home
 Replace `anonymine` with the username you choose.
 
 **Notice**: You can't add a user with an empty password, but you can choose a really simple one.
+
+Mac OS X
+--------
+
+TODO
+
+
+Cygwin/Windows
+--------------
+
+TODO
+
 
 
 Demo
