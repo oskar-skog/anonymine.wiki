@@ -60,9 +60,10 @@ sudo make install
 ###Install SSHD
 The SSH server doesn't come pre-installed on Mint and Ubuntu.  
 **WARNING**: The SSH server will start immediately after installation
-and the default configuration allows access to everyone (except root).
+and the default configuration allows access to everyone (except root),
+so we'll stop it until we have it configured properly.
 ```
-sudo apt-get install openssh-server
+sudo apt-get install openssh-server; sudo /etc/init.d/ssh stop
 ```
 
 ###Fix the configuration
@@ -97,6 +98,11 @@ sudo adduser --shell /usr/local/games/anonymine --ingroup games --no-create-home
 Replace `anonymine` with the username you choose.
 
 **Notice**: You can't add a user with an empty password, but you can choose a really simple one.
+
+And don't forget to start the SSH daemon:
+```
+sudo /etc/init.d/ssh start
+```
 
 Mac OS X
 --------
