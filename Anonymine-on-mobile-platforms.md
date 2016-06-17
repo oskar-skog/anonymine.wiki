@@ -15,10 +15,10 @@ SSH terminals
     https://play.google.com/store/apps/details?id=org.connectbot
   ) with [Hacker's Keyboard](
     https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard
-  ) is excellent.  You can try the demo by connecting to `anonymine@62.72.235.216:2222`
+  ) is excellent.  You can try the demo by connecting to 'anonymine@oskog97.com:2222'
   (the password is 'anonymine').
 - On iOS: Serverauditor works well, except for a minor bug (similar to the one in Shellinabox)
-  You can try the demo by creating a new host with: `62.72.235.216` as host, `2222` as port and
+  You can try the demo by creating a new host with: 'oskog97.com' as host, '2222' as port and
   `anonymine` as both username and password.
 - On Windows Phone: "The SSH Client" exists and maybe some day, PuTTY.
 
@@ -120,6 +120,6 @@ TODO
 Demo
 ====
 
-`ssh://anonymine@62.72.235.216:2222` with password `anonymine`.
+ssh://anonymine@oskog97.com:2222 with password 'anonymine'.
 
-`http://62.72.235.216:8080` with username and password `anonymine`.
+http://oskog97.com:8080 with username and password 'anonymine'.
