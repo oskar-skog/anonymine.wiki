@@ -122,5 +122,6 @@ Demo
 
 ssh://anonymine@oskog97.com:2222 with password 'anonymine'.
 
-(http://oskog97.com:8080/)[Test a demo of Anonymine in your browser. Password is 'anonymine'
-(notice that unixen **completely** hide the password as you type it)]
+[Test a demo of Anonymine in your browser. Password is 'anonymine'
+(notice that unixen **completely** hide the password as you type it)
+](http://oskog97.com:8080/)
