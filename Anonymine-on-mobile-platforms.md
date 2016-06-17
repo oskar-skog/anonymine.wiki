@@ -7,7 +7,6 @@ mobile platforms don't appear to have a Python interpreter nor curses library.
 However, they do have SSH terminals and Anonymine does work on platforms that do have SSH servers.
 
 
-
 SSH terminals
 =============
 
@@ -24,6 +23,15 @@ SSH terminals
 
 **Notice**: On unix, you don't see stars when you type your password.
 
+
+Demo
+====
+
+ssh://anonymine@oskog97.com:2222 with password 'anonymine'.
+
+[Test a demo of Anonymine in your browser. Password is 'anonymine'
+(notice that unixen **completely** hide the password as you type it)
+](http://oskog97.com:8080/)
 
 
 Setting up the server
@@ -116,12 +124,3 @@ Cygwin/Windows
 TODO
 
 
-
-Demo
-====
-
-ssh://anonymine@oskog97.com:2222 with password 'anonymine'.
-
-[Test a demo of Anonymine in your browser. Password is 'anonymine'
-(notice that unixen **completely** hide the password as you type it)
-](http://oskog97.com:8080/)
