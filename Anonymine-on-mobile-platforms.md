@@ -14,10 +14,10 @@ SSH terminals
     https://play.google.com/store/apps/details?id=org.connectbot
   ) with [Hacker's Keyboard](
     https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard
-  ) is excellent.  You can try the demo by connecting to 'ssh://anonymine@oskog97.com:2222'
+  ) is excellent.  You can try the demo by connecting to 'ssh://anonymine@anonymine-demo.oskog97.com:2222'
   (the password is 'anonymine').
 - On iOS: Serverauditor works well, except for a minor bug (similar to the one in Shellinabox)
-  You can try the demo by creating a new host with: 'oskog97.com' as host, '2222' as port and
+  You can try the demo by creating a new host with: 'anonymine-demo.oskog97.com' as host, '2222' as port and
   `anonymine` as both username and password.
 - On Windows Phone: "The SSH Client" exists and maybe some day, PuTTY.
 
@@ -27,9 +27,9 @@ SSH terminals
 Demo
 ====
 
-ssh://anonymine@oskog97.com:2222 with password 'anonymine'.
+ssh://anonymine@anonymine-demo.oskog97.com:2222 with password 'anonymine'.
 
-[Test a demo of Anonymine in your browser. Password is 'anonymine'](http://oskog97.com:8080/)
+[Test a demo of Anonymine in your browser. Password is 'anonymine'](http://anonymine-demo.oskog97.com:8080/)
 (notice that unixen **completely** hide the password as you type it)
 
 
