@@ -42,17 +42,8 @@ Login on the router ([username admin, password admin](http://192.168.1.1/)), fin
 and add port 22->port 22 on your local IP (192.168.x.x).  You should find your local IP either on the
 router's configuration pages or in the computer's network settings.
 
-[Linux Mint and Ubuntu](https://github.com/oskar-skog/anonymine/wiki/Setting-up-SSH-server-on-Mint-and-Ubuntu)
 
-Mac OS X
---------
+Specific Instructions
+---------------------
 
-TODO
-
-
-Cygwin/Windows
---------------
-
-TODO
-
-
+ - [Linux Mint, Ubuntu, and similar](https://github.com/oskar-skog/anonymine/wiki/Setting-up-SSH-server-on-Mint-and-Ubuntu)
