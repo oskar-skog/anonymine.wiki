@@ -14,20 +14,14 @@ SSH terminals
     https://play.google.com/store/apps/details?id=org.connectbot
   ) with [Hacker's Keyboard](
     https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard
-  ) is excellent.  You can try the demo by connecting to 'ssh://anonymine@anonymine-demo.oskog97.com:2222'
-  (the password is 'anonymine').
+  ) is excellent.  You can try the demo by connecting to `anonymine@anonymine-demo.oskog97.com:2222`
+  (the password is `anonymine`).
 - On iOS: Serverauditor works well, except for a minor bug (similar to the one in Shellinabox)
-  You can try the demo by creating a new host with: 'anonymine-demo.oskog97.com' as host, '2222' as port and
+  You can try the demo by creating a new host with: `anonymine-demo.oskog97.com` as host, `2222` as port and
   `anonymine` as both username and password.
 - On Windows Phone: "The SSH Client" exists and maybe some day, PuTTY.
 
 **Notice**: On unix, you don't see stars when you type your password.
-
-
-Demo
-====
-
-ssh://anonymine@anonymine-demo.oskog97.com:2222 with password 'anonymine'.
 
 
 
@@ -38,7 +32,7 @@ On a unix machine, this is piece of cake.  Just create a new user with Anonymine
 allow remote access to this account.
 
 To play Anonymine remotely, you need to know:
-- the [IP address](https://www.whatismyip.com/)
+- the IP address
 - port (**22**)
 - username (you choose this yourself)
 - password (you choose this yourself)
