@@ -24,14 +24,14 @@ sudo apt-get install openssh-server; sudo /etc/init.d/ssh stop
 I would recommend that you now edit `/etc/security/access.conf` and `/etc/pam.d/sshd`
 to prevent unwanted logins.
 
-`sudo gedit /etc/security/access.conf` and add the following lines to the end of the file:
+Run `sudo gedit /etc/security/access.conf` and add the following lines to the end of the file:
 ```
 + : anonymine : ALL
 - : ALL : ALL EXCEPT LOCAL
 ```
-Replace `anonymine` with the username you will choose.
+(Replace `anonymine` with the username you will choose.)
 
-`sudo gedit /etc/pam.d/sshd` and replace
+Then run `sudo gedit /etc/pam.d/sshd` and replace
 ```
 # Uncomment and edit /etc/security/access.conf if you need to set complex
 # access limits that are hard to express in sshd_config.
