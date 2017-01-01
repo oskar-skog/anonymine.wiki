@@ -14,11 +14,11 @@ SSH terminals
     https://play.google.com/store/apps/details?id=org.connectbot
   ) with [Hacker's Keyboard](
     https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard
-  ) is excellent.  You can try the demo by connecting to `anonymine@anonymine-demo.oskog97.com:2222`
-  (the password is `anonymine`).
+  ) is excellent.  You can try the demo by connecting to `play@anonymine-demo.oskog97.com:2222`
+  (no password).
 - On iOS: Serverauditor works well, except for a minor bug (similar to the one in Shellinabox)
-  You can try the demo by creating a new host with: `anonymine-demo.oskog97.com` as host, `2222` as port and
-  `anonymine` as both username and password.
+  You can "create a new host" with host `anonymine-demo.oksog97.com`, port `2222` and username `play`.
+  Set `Password` to anything (except empty) to stop the password prompt from appearing each time you want to play.
 - On Windows Phone: "The SSH Client" exists and maybe some day, PuTTY.
 
 **Notice**: On unix, you don't see stars when you type your password.
